@@ -1,0 +1,86 @@
+{
+  "privacy": "Ochrana osobních údajů",
+  "delete": "Smazat účet",
+  "updated": "Poslední aktualizace: 3. prosince 2026",
+  "title": "Smazání účtu Kruzik",
+  "blurb": "Přihlaste se emailem a heslem, které používáte v aplikaci. Účet můžete smazat zde, i když už aplikaci nemáte nainstalovanou.",
+  "lead": "Jak iShowroom nakládá s vašimi údaji v aplikaci Kruzik.",
+  "removed": "Co bude smazáno",
+  "items": [
+    "Přihlašovací účet a profil",
+    "Uložené cloudové konfigurace a jejich nahrané obrázky",
+    "Poptávky spojené s účtem, PDF dokumenty a zdrojové soubory",
+    "Nové sdílené odkazy s evidovaným vlastníkem"
+  ],
+  "notice": "Smazání je trvalé a nelze ho vrátit.",
+  "timing": "Po přijetí žádosti bude účet ihned zablokován. Čištění cloudu začne po 10 minutách, aby mohly doběhnout rozpracované úlohy, a obvykle skončí do 24 hodin. Průběh můžete sledovat na této stránce.",
+  "exceptions": "Již doručené emaily se zpětně neodvolají. Soubory v ochranné lhůtě Google Cloud zaniknou po 7 dnech. Starší sdílené odkazy bez evidence vlastníka nelze automaticky odstranit; pošlete je na info@ishowroom.cz. Data vytvořená jako host nejsou spojena s účtem; o jejich smazání nás požádejte.",
+  "email": "Emailová adresa",
+  "password": "Heslo",
+  "confirm": "Rozumím, že můj účet a jeho cloudová data budou trvale smazány.",
+  "submit": "Trvale smazat účet",
+  "reset": "Zapomenuté heslo?",
+  "safe": "Heslo se posílá pouze službě Google Firebase pro přihlášení. Není součástí adresy stránky ani se neposílá našemu backendu pro mazání.",
+  "contact": "Potřebujete pomoc?",
+  "back": "Zpět na ochranu osobních údajů",
+  "pending": "Žádost o smazání přijata",
+  "pendingText": "Vaše žádost byla přijata. Účet již není dostupný. Čištění čeká na zpracování; průběh můžete zkontrolovat návratem na tuto stránku.",
+  "complete": "Účet byl smazán",
+  "completeText": "Přihlašovací účet a cloudová data spojená s ním byly smazány. Výše popsané výjimky nadále platí. Stránku můžete zavřít.",
+  "working": "Odesílání žádosti…",
+  "check": "Zkontrolovat průběh",
+  "error": "Žádost se nepodařilo dokončit. Zkontrolujte připojení a zkuste to znovu. Pokud problém trvá, napište na info@ishowroom.cz.",
+  "credentials": "Přihlášení se nezdařilo. Zkontrolujte email a heslo, případně obnovte heslo.",
+  "throttle": "Příliš mnoho pokusů. Počkejte a zkuste to znovu.",
+  "resetSent": "Pokud pro tuto adresu existuje účet, odešleme email pro obnovu hesla. Zkontrolujte i nevyžádanou poštu.",
+  "emailRequired": "Nejdříve zadejte emailovou adresu.",
+  "statusUnavailable": "Průběh je dočasně nedostupný. Přijatá žádost zůstává ve frontě. Zkuste kontrolu později.",
+  "receiptExpired": "Toto sledování průběhu již není dostupné. Pokud potřebujete potvrzení, napište na info@ishowroom.cz.",
+  "noscript": "Pro přihlášení a smazání povolte JavaScript. Pokud to není možné, kontaktujte info@ishowroom.cz.",
+  "sections": [
+    [
+      "O těchto zásadách",
+      "Zásady platí pro aplikaci Kruzik a tento web pro správu účtu a ochranu soukromí. Provozovatelem je iShowroom s.r.o., Česká republika. Dotazy a žádosti týkající se osobních údajů posílejte na info@ishowroom.cz."
+    ],
+    [
+      "Účet a konfigurace",
+      "Při registraci zpracováváme jméno, emailovou adresu, identifikátor účtu Firebase a údaje pro ověření. Přihlášení heslem zajišťuje Google Firebase. Cloudové ukládání a sdílení může ukládat konfigurace vrat, náhledy a obrázky, které se rozhodnete přidat. Konfigurace uložené pouze v zařízení zůstávají místní, dokud nepoužijete cloudovou funkci."
+    ],
+    [
+      "Poptávky a dokumenty",
+      "Při odeslání poptávky zpracováváme zadané kontaktní údaje, zprávu, informace o montáži, specifikaci vrat, vybrané obrázky a vytvořené technické/PDF dokumenty. Poptávku s přílohami zasíláme vám a vybranému prodejci, aby mohl odpovědět. Poptávku lze odeslat také bez účtu jako host."
+    ],
+    [
+      "Kamera a rozšířená realita",
+      "Přístup ke kameře slouží k AR zobrazení a vytváření obrázků v aplikaci. Oprávnění můžete upravit v nastavení zařízení. Obrázky, které zahrnete do uložené nebo sdílené konfigurace, poptávky či dokumentu, mohou být v rámci této funkce nahrány do cloudu. Kameru nepoužíváme k reklamě."
+    ],
+    [
+      "Údaje o používání",
+      "Aplikace používá Google Analytics for Firebase k zaznamenávání interakcí a technického kontextu, například obrazovek, použitých funkcí, platformy a informace, zda je relace přihlášená. Technické záznamy slouží k bezpečnosti a řešení chyb. Tento právní web nenačítá analytické ani reklamní skripty. GitHub Pages a služby Google zpracovávají technické údaje spojení potřebné k doručení webu a přihlášení."
+    ],
+    [
+      "Účely a právní základy",
+      "Údaje zpracováváme k poskytování vyžádaných funkcí účtu, konfigurace a poptávky a k provedení kroků na vaši žádost před případným uzavřením smlouvy. Nezbytné technické údaje zpracováváme také na základě oprávněného zájmu na bezpečném a spolehlivém provozu a plníme právní povinnosti. Pokud zpracování podle platného práva vyžaduje souhlas, musí být získán a lze jej odvolat."
+    ],
+    [
+      "Poskytovatelé a příjemci",
+      "Používáme Google Firebase / Google Cloud pro přihlášení, úložiště a backend, Google Analytics pro měření používání, Brevo pro transakční emaily poptávek a GitHub Pages pro tento web. Vybraný prodejce obdrží poptávku, kterou mu odešlete. Poskytovatelé mohou zpracovávat údaje mezinárodně podle svých podmínek zpracování a záruk pro předávání. Osobní údaje neprodáváme."
+    ],
+    [
+      "Uchovávání a mazání",
+      "Údaje účtu a uložené cloudové konfigurace uchováváme po dobu existence účtu nebo do jejich smazání. Smazání účtu odstraní identitu, uložený cloudový obsah, poptávky spojené s účtem, zdrojové soubory, vytvořené PDF a sdílené odkazy s evidovaným vlastníkem. Po přijetí žádosti zablokuje přístup a obvykle skončí do 24 hodin. Google Cloud uchovává soubory v ochranné lhůtě soft delete po dobu 7 dnů. Potvrzení průběhu zaniká 7 dnů po dokončení. Minimální technické a bezpečnostní záznamy podléhají nastavené době uchování poskytovatelů. Anonymní nebo souhrnné statistiky, které vás neidentifikují, mohou zůstat."
+    ],
+    [
+      "Omezení mazání účtu",
+      "Smazání účtu neodvolá již doručené přílohy emailů a kopie u příjemců. Starší sdílené konfigurace vytvořené před evidováním vlastníka nelze automaticky přiřadit k účtu. Pošlete tyto odkazy na info@ishowroom.cz. Poptávky a exporty dokumentů vytvořené jako host nejsou spojeny s později založeným účtem; pro smazání nás kontaktujte a ověřte svůj vztah k údajům. Místní kopie v aplikaci se vzdáleně nemaže: odstraňte ji v aplikaci nebo aplikaci odinstalujte."
+    ],
+    [
+      "Vaše práva",
+      "Podle platného práva můžete požadovat přístup, opravu, výmaz, omezení či přenositelnost osobních údajů a vznést námitku proti zpracování na základě oprávněného zájmu. Kontaktujte info@ishowroom.cz. Můžeme požádat o přiměřené ověření totožnosti. Můžete podat stížnost u příslušného dozorového úřadu, například českého Úřadu pro ochranu osobních údajů (ÚOOÚ)."
+    ],
+    [
+      "Děti a změny",
+      "Aplikace není určena k vědomému shromažďování osobních údajů dětí. Pokud se domníváte, že nám dítě údaje poskytlo, kontaktujte nás. Při změně našich postupů upravíme tyto zásady a datum aktualizace."
+    ]
+  ]
+}

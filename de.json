@@ -1,0 +1,86 @@
+{
+  "privacy": "Datenschutzerklärung",
+  "delete": "Konto löschen",
+  "updated": "Zuletzt aktualisiert: 3. Dezember 2026",
+  "title": "Kruzik-Konto löschen",
+  "blurb": "Melden Sie sich mit der E-Mail-Adresse und dem Passwort aus der App an. Sie können das Konto hier löschen, auch wenn Sie die App bereits deinstalliert haben.",
+  "lead": "Wie iShowroom Ihre Informationen in der Kruzik-App verarbeitet.",
+  "removed": "Diese Daten werden gelöscht",
+  "items": [
+    "Ihr Anmeldekonto und Profil",
+    "Gespeicherte Cloud-Konfigurationen und hochgeladene Bilder",
+    "Kontobezogene Anfragen, PDF-Dokumente und Quelldateien",
+    "Neue Freigabelinks mit gespeichertem Eigentümer"
+  ],
+  "notice": "Die Löschung ist dauerhaft und kann nicht rückgängig gemacht werden.",
+  "timing": "Nach Annahme wird Ihr Konto sofort gesperrt. Die Cloud-Bereinigung beginnt nach einer Wartezeit von 10 Minuten für laufende Aufgaben und ist normalerweise innerhalb von 24 Stunden abgeschlossen. Den Fortschritt können Sie hier prüfen.",
+  "exceptions": "Bereits zugestellte E-Mails werden nicht zurückgerufen. Dateien im Google-Cloud-Papierkorb verfallen nach 7 Tagen. Ältere Freigabelinks ohne Eigentümerdaten können nicht automatisch gelöscht werden; senden Sie diese an info@ishowroom.cz. Als Gast erstellte Daten sind nicht mit Ihrem Konto verknüpft; kontaktieren Sie uns für deren Löschung.",
+  "email": "E-Mail-Adresse",
+  "password": "Passwort",
+  "confirm": "Ich verstehe, dass mein Konto und seine Cloud-Daten dauerhaft gelöscht werden.",
+  "submit": "Konto dauerhaft löschen",
+  "reset": "Passwort vergessen?",
+  "safe": "Ihr Passwort wird nur zur Anmeldung an Google Firebase gesendet. Es erscheint weder in der Seitenadresse noch wird es an unser Lösch-Backend gesendet.",
+  "contact": "Benötigen Sie Hilfe?",
+  "back": "Zur Datenschutzerklärung",
+  "pending": "Löschung beantragt",
+  "pendingText": "Ihre Anfrage wurde angenommen. Ihr Konto ist nicht mehr verfügbar. Die Bereinigung steht noch aus. Sie können zu dieser Seite zurückkehren, um den Fortschritt zu prüfen.",
+  "complete": "Konto gelöscht",
+  "completeText": "Ihr Anmeldekonto und die damit verknüpften Cloud-Daten wurden gelöscht. Die oben beschriebenen Ausnahmen gelten weiterhin. Sie können diese Seite schließen.",
+  "working": "Anfrage wird gesendet…",
+  "check": "Fortschritt prüfen",
+  "error": "Die Anfrage konnte nicht abgeschlossen werden. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut. Wenn das Problem bleibt, kontaktieren Sie info@ishowroom.cz.",
+  "credentials": "Anmeldung fehlgeschlagen. Prüfen Sie E-Mail-Adresse und Passwort oder setzen Sie das Passwort zurück.",
+  "throttle": "Zu viele Versuche. Bitte warten Sie und versuchen Sie es erneut.",
+  "resetSent": "Wenn ein Konto mit dieser Adresse existiert, wird eine E-Mail zum Zurücksetzen des Passworts gesendet. Prüfen Sie auch Ihren Spam-Ordner.",
+  "emailRequired": "Geben Sie zuerst Ihre E-Mail-Adresse ein.",
+  "statusUnavailable": "Der Fortschritt ist vorübergehend nicht verfügbar. Ihre angenommene Anfrage bleibt vorgemerkt. Versuchen Sie die Prüfung später erneut.",
+  "receiptExpired": "Diese Fortschrittsanzeige ist nicht mehr verfügbar. Kontaktieren Sie info@ishowroom.cz, wenn Sie eine Bestätigung benötigen.",
+  "noscript": "Aktivieren Sie JavaScript zur Anmeldung und Löschanfrage. Falls das nicht möglich ist, kontaktieren Sie info@ishowroom.cz.",
+  "sections": [
+    [
+      "Über diese Erklärung",
+      "Diese Erklärung gilt für die Kruzik-App und diese Konto- und Datenschutzwebsite. Betreiber ist iShowroom s.r.o., Tschechische Republik. Fragen und Anträge zum Datenschutz richten Sie an info@ishowroom.cz."
+    ],
+    [
+      "Konto und Konfigurationen",
+      "Bei der Registrierung verarbeiten wir Ihren Namen, Ihre E-Mail-Adresse, die Firebase-Kontokennung und Authentifizierungsdaten. Die Passwortanmeldung wird von Google Firebase durchgeführt. Cloud-Speicherung und Freigabe können Torkonfigurationen, Vorschaubilder und von Ihnen hinzugefügte Bilder speichern. Nur auf Ihrem Gerät gespeicherte Konfigurationen bleiben lokal, bis Sie eine Cloud-Funktion verwenden."
+    ],
+    [
+      "Anfragen und Dokumente",
+      "Beim Senden einer Anfrage verarbeiten wir Ihre angegebenen Kontaktdaten, Nachricht, Montageinformationen, Torspezifikationen, ausgewählte Bilder und erzeugte technische/PDF-Dokumente. Die Anfrage mit Anhängen wird an Sie und den ausgewählten Vertriebspartner gesendet, damit dieser antworten kann. Anfragen sind auch ohne Konto als Gast möglich."
+    ],
+    [
+      "Kamera und Augmented Reality",
+      "Der Kamerazugriff unterstützt AR-Darstellung und die Erstellung von Bildern innerhalb der App. Sie können die Berechtigung in den Geräteeinstellungen ändern. Bilder, die Sie in gespeicherte oder geteilte Konfigurationen, Anfragen oder Dokumente aufnehmen, können im Rahmen dieser Funktion hochgeladen werden. Wir verwenden die Kamera nicht für Werbung."
+    ],
+    [
+      "Nutzungsinformationen",
+      "Die App verwendet Google Analytics for Firebase für App-Interaktionen und technischen Kontext, etwa Bildschirme, Funktionsnutzung, Plattform und ob eine Sitzung angemeldet ist. Technische Protokolle dienen Sicherheit und Fehlerdiagnose. Diese rechtliche Website lädt keine Analyse- oder Werbeskripte. GitHub Pages und Google-Dienste verarbeiten die technischen Verbindungsdaten, die für Website und Anmeldung erforderlich sind."
+    ],
+    [
+      "Zwecke und Rechtsgrundlagen",
+      "Wir verarbeiten Daten zur Bereitstellung angeforderter Konto-, Konfigurations- und Anfragefunktionen sowie für Maßnahmen auf Ihren Wunsch vor einem möglichen Vertrag. Erforderliche technische Daten verarbeiten wir auch aufgrund unseres berechtigten Interesses an Sicherheit und zuverlässigem Betrieb sowie zur Erfüllung rechtlicher Pflichten. Soweit geltendes Recht eine Einwilligung erfordert, muss diese eingeholt werden und kann widerrufen werden."
+    ],
+    [
+      "Dienstleister und Empfänger",
+      "Wir verwenden Google Firebase / Google Cloud für Anmeldung, Speicherung und Backend, Google Analytics für Nutzungsmessung, Brevo für transaktionale Anfrage-E-Mails und GitHub Pages für diese Website. Der ausgewählte Vertriebspartner erhält die von Ihnen gesendete Anfrage. Anbieter können Daten international nach ihren geltenden Auftragsverarbeitungsbedingungen und Übermittlungsgarantien verarbeiten. Wir verkaufen keine personenbezogenen Daten."
+    ],
+    [
+      "Aufbewahrung und Löschung",
+      "Kontodaten und gespeicherte Cloud-Konfigurationen bleiben bis zur Löschung bzw. solange das Konto besteht gespeichert. Die Kontolöschung entfernt Identität, gespeicherte Cloud-Inhalte, kontobezogene Anfragen, Quelldateien, erstellte PDFs und Freigabelinks mit erfasstem Eigentümer. Der Zugang wird nach Annahme gesperrt; die Löschung endet normalerweise innerhalb von 24 Stunden. Google Cloud bewahrt weich gelöschte Dateien 7 Tage auf. Fortschrittsbelege verfallen 7 Tage nach Abschluss. Minimale technische/Sicherheitsprotokolle unterliegen den eingestellten Aufbewahrungsfristen der Anbieter. Anonyme oder aggregierte Statistiken, die Sie nicht identifizieren, können erhalten bleiben."
+    ],
+    [
+      "Grenzen der Kontolöschung",
+      "Bereits zugestellte E-Mail-Anhänge und Kopien bei Empfängern können nicht zurückgerufen werden. Ältere geteilte Konfigurationen ohne erfassten Eigentümer können nicht automatisch einem Konto zugeordnet werden. Senden Sie diese Links an info@ishowroom.cz. Als Gast erstellte Anfragen und Dokumentexporte werden nicht mit einem später erstellten Konto verknüpft; kontaktieren Sie uns zur Löschung und weisen Sie Ihren Bezug zu den Daten nach. Lokale App-Kopien werden nicht aus der Ferne gelöscht: entfernen Sie sie in der App oder deinstallieren Sie die App."
+    ],
+    [
+      "Ihre Rechte",
+      "Nach geltendem Recht können Sie Auskunft, Berichtigung, Löschung, Einschränkung oder Übertragbarkeit Ihrer personenbezogenen Daten verlangen und einer Verarbeitung aufgrund berechtigter Interessen widersprechen. Kontakt: info@ishowroom.cz. Wir können einen angemessenen Identitätsnachweis anfordern. Sie können sich bei einer zuständigen Datenschutzbehörde beschweren, darunter dem tschechischen Amt für den Schutz personenbezogener Daten (ÚOOÚ)."
+    ],
+    [
+      "Kinder und Änderungen",
+      "Die App ist nicht darauf ausgelegt, wissentlich personenbezogene Daten von Kindern zu erfassen. Wenn Sie glauben, dass ein Kind solche Daten bereitgestellt hat, kontaktieren Sie uns. Bei Änderungen unserer Verfahren aktualisieren wir diese Erklärung und das Datum oben."
+    ]
+  ]
+}

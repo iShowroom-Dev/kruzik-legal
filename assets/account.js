@@ -1,5 +1,9 @@
 /* No analytics, third-party scripts, URL credentials, or persistent sign-in. */
 'use strict';
+if (window.top !== window.self) {
+  document.body.textContent = 'Open this account page directly: https://ishowroom-dev.github.io/kruzik-legal/delete-account/';
+  throw Error('Account pages cannot run in an embedded frame.');
+}
 const copy = JSON.parse(document.getElementById('copy').textContent);
 const form = document.getElementById('delete-form');
 const email = document.getElementById('email');
